@@ -46,3 +46,6 @@ print("Horas totales:", horas_totales)
 print("Horas extra:", horas_extra)
 
 conexion.close()
+
+def saludar(nombre):
+    returnf", {nombre}"
