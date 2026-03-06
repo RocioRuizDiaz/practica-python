@@ -48,4 +48,7 @@ print("Horas extra:", horas_extra)
 conexion.close()
 
 def saludar(nombre):
-    returnf", {nombre}"
+    return f", {nombre}"
+
+def despedir(nombre):
+    return f"Chau, {nombre}!"
