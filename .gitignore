@@ -1,0 +1,5 @@
+# Crear el archivo .gitignore
+.vscode/
+*.db
+__pycache__/
+.env
